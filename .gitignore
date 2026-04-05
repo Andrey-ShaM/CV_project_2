@@ -1,0 +1,5 @@
+data_mask/
+dataset/
+results/
+yolov5/
+*.pt
